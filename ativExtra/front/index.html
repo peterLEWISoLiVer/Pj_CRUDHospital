@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+        #container {
+            display: flex;
+            gap: 20px;
+        }
+
+        #divPaciente, 
+        #divMedico, 
+        #consultar {
+            flex: 1;
+            border: 1px solid #312c2c;
+            padding: 10px;
+        }
+    </style>
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="container">
+        <div id="divPaciente">
+            <h1>LISTA DE PACIENTES</h1>
+            <ul id="lista-pacientes">
+
+            </ul>
+        </div>
+        <div id="divMedico">
+            <h1>LISTA DE MÉDICOS</h1>
+            <ul id="lista-medicos">
+            </ul>
+        </div>
+
+        <div id="consultar">
+            <h1>Pesquisar consulta</h1>
+            <input type="text" id="nomePaciente" placeholder="nomePaciente">
+            <button id="btn" value="Pesquisar" onclick="buscarNome()">🔍</button>
+            <div id="pesquisa-consulta">
+                <ul id="filtro-pesquisa">
+
+                </ul>
+            </div>
+        </div>
+
+        <div id="inserir">
+            <h1>Cadastrar Paciente</h1>
+            <input type="text" id="novo-paciente" placeholder="nomePaciente">
+            <button id="btn" value="Pesquisar" onclick="cadastrarPaciente()">Cadastrar</button>
+        </div>    
+    </div>
+    <h1>Atualizar Paciente</h1>
+        <input type="number" id="id-paciente" placeholder="ID do Paciente">
+        <input type="text" id="nome-paciente-atualizar" placeholder="Novo nome">
+        <button onclick="attUser()">Atualizar</button>
+    </div>
+
+<script src="app.js"></script>
+</body>
+
+</html>
